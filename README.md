@@ -17,6 +17,9 @@
 
 <h1 align="center">Master POS — Ale Ponce</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Sistema de punto de venta para servicios de belleza: clientes, ventas, productos y citas.
 </p>
